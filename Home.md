@@ -1,0 +1,1 @@
+Welcome to the Diploma_Accounting_of_equipment_operation wiki!
